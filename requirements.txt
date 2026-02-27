@@ -1,0 +1,10 @@
+asyncio
+websockets
+numpy
+pandas
+pydantic
+pyyaml
+loguru
+python-dotenv
+py-clob-client
+

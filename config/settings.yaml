@@ -1,0 +1,26 @@
+private_key: "REPLACE_ME"
+rpc_url: "https://polygon-rpc.com"
+polymarket_host: "https://clob.polymarket.com"
+market_slug: "btc-5m-up-down"
+token_id_yes: "REPLACE_YES_TOKEN_ID"
+token_id_no: "REPLACE_NO_TOKEN_ID"
+
+mode: "paper"
+trading_enabled: false
+
+position_size: 10
+trade_threshold: 0.08
+decision_interval_seconds: 1
+feature_window_seconds: 60
+
+stream:
+  binance_enabled: true
+  coinbase_enabled: true
+
+risk:
+  max_trades_per_round: 1
+  max_daily_trades: 30
+  cooldown_rounds_after_loss: 1
+
+trade_log_path: "logs/trades.jsonl"
+
